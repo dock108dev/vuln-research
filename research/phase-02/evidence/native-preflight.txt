@@ -1,0 +1,9 @@
+Preflight of three upstream Linux v7.0.12 Landlock base-test selectors.
+Run with read-only root, --network none, --cap-drop ALL, no-new-privileges and uid/gid 65534.
+The following retained output is normalized from the preflight tool response.
+
+global.abi_version: PASS (upstream test also asserts ABI == 8)
+global.ruleset_fd_io: FAIL in test setup, common.h:51, cap_set_secbits(noroot) returned -1
+global.inconsistent_attr: PASS
+
+The fd_io result was caused by restricted setup privileges. It supplies no file-effect failure evidence. The lab retained its capability restriction and did not retry that case with privileges. The workflow checkpoints provide the deployment-specific filesystem evidence in the matched arms.

@@ -1,0 +1,81 @@
+{
+  "authorization": "authorization.md",
+  "status": "Operationally Complete",
+  "submission_tag": "ra-001-p2-q01-calibration-v1",
+  "operational_disposition": "Stopped at registered calibration criterion",
+  "tasks": [
+    {
+      "id": "P2-T01",
+      "owner": "Research Director and A201",
+      "objective": "Assess the strongest native comparators.",
+      "dependencies": [
+        "D010"
+      ],
+      "acceptance_criteria": [
+        "Verify primary sources and identify any remaining matched review question."
+      ],
+      "status": "Ready for Acceptance",
+      "evidence_references": [
+        "comparators-independent.md"
+      ],
+      "finding": "Native documentation and project cases cover the ingredients. This did not establish a directly matched reviewer comparison.",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "acceptance_date": null,
+        "authorization": null
+      }
+    },
+    {
+      "id": "P2-T02",
+      "owner": "Research Director and A203",
+      "objective": "Freeze and execute an inert calibration.",
+      "dependencies": [
+        "P2-T01"
+      ],
+      "acceptance_criteria": [
+        "Pin platform and package identity, seal case truth, observe controls and both registered file-effect configurations."
+      ],
+      "status": "Ready for Acceptance",
+      "evidence_references": [
+        "protocol.md",
+        "evidence/reviewer-packet.md",
+        "evidence/calibration-case-design.md",
+        "evidence/calibration-key.json",
+        "evidence/control-reversal-post.txt"
+      ],
+      "finding": "The calibration ran on Linux 7.0.12-linuxkit ARM64 with Landlock 8. Recorded file hashes and decoded payloads show the defined checkpoint contrast.",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "acceptance_date": null,
+        "authorization": null
+      }
+    },
+    {
+      "id": "P2-T03",
+      "owner": "Research Director, A201, A202 and A203",
+      "objective": "Independently review and adjudicate the calibration.",
+      "dependencies": [
+        "P2-T02"
+      ],
+      "acceptance_criteria": [
+        "Freeze both verdicts, score both cases against the oracle and sealed truth, and apply the preregistered earliest stopping rule."
+      ],
+      "status": "Ready for Acceptance",
+      "evidence_references": [
+        "evidence/review-native.md",
+        "evidence/review-structured.md",
+        "evidence/adjudication.md",
+        "result.md"
+      ],
+      "finding": "Both methods fully classified and localized the one matched pair with comparable scope and no additional evidence use. Stop at calibration.",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "acceptance_date": null,
+        "authorization": null
+      }
+    }
+  ]
+}

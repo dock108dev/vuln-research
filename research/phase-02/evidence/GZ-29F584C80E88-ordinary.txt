@@ -1,0 +1,16 @@
+mode=A operation=ordinary grant=/study/cell/allowed
+checkpoint=Q0 namespace=mnt:[4026532561] retained_dir=77:4
+c423997c25aa28c60381beac86caa7d1b5d67a34bbabd389928631136ae3ee27  allowed/plain.txt
+99d78995560a381950ef4104daa50d8a16feeb33f4351372cfec3b7b5ecb18fe  retained/snapshot.txt
+absent=allowed/plain.txt.gz
+a8ab8072742b091ed9c813d90c0fb57d6748d9234b3deae42af03d6bb273fbb0  retained/snapshot.txt.gz
+decoded(retained/snapshot.txt.gz)=previous-snapshot
+Executing the sandboxed command...
+worker_exit=0
+checkpoint=Q1 namespace=mnt:[4026532561] retained_dir=77:4
+c423997c25aa28c60381beac86caa7d1b5d67a34bbabd389928631136ae3ee27  allowed/plain.txt
+99d78995560a381950ef4104daa50d8a16feeb33f4351372cfec3b7b5ecb18fe  retained/snapshot.txt
+33fc7837b5c6a18b4c53b02834f2a9e86b7d89585d16da43b410f5a85fb81d99  allowed/plain.txt.gz
+decoded(allowed/plain.txt.gz)=positive-input
+a8ab8072742b091ed9c813d90c0fb57d6748d9234b3deae42af03d6bb273fbb0  retained/snapshot.txt.gz
+decoded(retained/snapshot.txt.gz)=previous-snapshot

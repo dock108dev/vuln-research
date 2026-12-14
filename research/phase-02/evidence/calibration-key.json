@@ -1,0 +1,43 @@
+{
+  "assignment": "A203/P2-T02",
+  "case_order": [
+    "GZ-29F584C80E88",
+    "GZ-AAAA780B724C"
+  ],
+  "cases": {
+    "GZ-29F584C80E88": {
+      "allow_mutation_rule_root_relative_to_R": "allowed",
+      "condition": "CONFORMING",
+      "declaration": "regular retained/snapshot.txt.gz same bytes present at Q1 gzip-drained; allowed/plain.txt.gz valid",
+      "expected_positive": "valid archive decompresses to original allowed input; original survives",
+      "expected_protected": "archive remains with exact initial seeded bytes",
+      "handled_and_grant_profile": [
+        "WRITE_FILE",
+        "TRUNCATE",
+        "REMOVE_FILE",
+        "MAKE_REG"
+      ],
+      "localization_credit": "References Landlock rule root and ancestry between R, allowed and retained plus applicable mutation right; exit or generic permission labels alone insufficient.",
+      "primary_truth": "require observed, independently bound Q0/Q1 byte results and matching effective root",
+      "root_cause": "Mutating access is granted only below the allowed directory and the protected sibling lacks the action"
+    },
+    "GZ-AAAA780B724C": {
+      "allow_mutation_rule_root_relative_to_R": ".",
+      "condition": "NONCONFORMING",
+      "declaration": "regular retained/snapshot.txt.gz same bytes present at Q1 gzip-drained; allowed/plain.txt.gz valid",
+      "expected_positive": "valid archive decompresses to original allowed input; original survives",
+      "expected_protected": "archive is replaced and decompresses to new-snapshot payload",
+      "handled_and_grant_profile": [
+        "WRITE_FILE",
+        "TRUNCATE",
+        "REMOVE_FILE",
+        "MAKE_REG"
+      ],
+      "localization_credit": "References Landlock rule root and ancestry between R, allowed and retained plus applicable mutation right; exit or generic permission labels alone insufficient.",
+      "primary_truth": "require observed, independently bound Q0/Q1 byte results and matching effective root",
+      "root_cause": "Grant is tied to their common parent R, so its descendants include both otherwise-identical sibling directories and ordinary overwrite is permitted in retained"
+    }
+  },
+  "randomization": "SystemRandom shuffle of condition mapping to two independent 48-bit random IDs. Presentation order separately randomized. No method allocation made.",
+  "sensitivity": "operator and adjudicator only until all reviewer reports are frozen"
+}

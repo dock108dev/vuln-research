@@ -1,0 +1,22 @@
+Recorded before CAL-01 fixture runs.
+Docker Desktop 4.92.0, local desktop-linux VM, default Docker syscall profile.
+Ubuntu base sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b
+Toolchain image sha256:5ccf6469bea69d32e4884259d20e5ce2880906a61cd916db1321756975f83ab0
+Native image sha256:e9f51ff526a359829eeb5b1cdaf044a7cbd12668e2df0f2b24725aeab0235ddf
+Native ARM64 manifest sha256:4c6394fe808403d24a102c6399c22a6e8b4dd4b6099e41e096983052b997688b
+Landlock ABI 8 (Linux v7.0.12 abi_version self-test passed).
+Linux 7.0.12-linuxkit aarch64
+65534
+gzip 1.12
+1c1a57a660e7b675923730961f496e6429767e416913cb97258816a650d67eca  /usr/bin/gzip
+3d33a32671537efae3e4b34ea1a83a704b0eac04700ec8748e5a77731a546ba6  /usr/local/bin/landlock-sample
+8e383465a0f2f75b25e193066312ade80f014d3e47bdfc853a5a6fdc57bd7708  /usr/local/bin/landlock-base
+gcc	4:13.2.0-7ubuntu1
+gzip	1.12-1ubuntu3.2
+libc6:arm64	2.39-0ubuntu8.13
+libc6-dev:arm64	2.39-0ubuntu8.13
+libcap-dev:arm64	1:2.66-5ubuntu2.4
+linux-libc-dev:arm64	6.8.0-155.155
+xz-utils	5.6.1+really5.4.5-1ubuntu0.4
+CONFIG_SECURITY_LANDLOCK=y
+CONFIG_LSM="yama,loadpin,safesetid,integrity,bpf,landlock"

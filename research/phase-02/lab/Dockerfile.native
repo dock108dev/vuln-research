@@ -1,0 +1,5 @@
+FROM ra001-pilot-toolchain:local
+COPY include /native/include
+COPY sandboxer.c /native/sandboxer.c
+COPY selftests /native/selftests
+RUN gcc -Wall -O2 -I/native/include /native/sandboxer.c -o /usr/local/bin/landlock-sample && gcc -Wall -O2 -I/native/include -I/native/selftests /native/selftests/landlock/base_test.c -o /usr/local/bin/landlock-base -lcap -pthread
