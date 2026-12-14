@@ -5,7 +5,9 @@
   "repository": {
     "branch": "main",
     "remote": null,
-    "submission_tag": "ra-001-phase-01-submission-v1"
+    "submission_tag": "ra-001-phase-01-submission-v1",
+    "evidence_commit": "bafb906a4195ff87e420000744bd26480e04142d",
+    "revision_rule": "Evidence paths are pinned to the base commit and SHA-256. The register itself is pinned by path at the annotated submission tag to avoid self-reference."
   },
   "phase_status": "Under Principal Investigator Review",
   "submissions": [
@@ -34,7 +36,14 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/literature-review/README.md",
+          "sha256": "01706345ce719ffb20bdfe6932d905df30cb6d9fc051c44d8b208ec5e737c726"
+        }
+      ]
     },
     {
       "id": "R002",
@@ -62,7 +71,19 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/prior-art/README.md",
+          "sha256": "287b0f87521edfa7973fca2d581c73bd891673a8fb4ddae79590e0f8efb67b54"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/prior-art/registry.json",
+          "sha256": "e7fb098832e97aff42c5d143c76a14cf368032dbfdfc33611290bf8ab7e0a9d1"
+        }
+      ]
     },
     {
       "id": "R003",
@@ -92,7 +113,19 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/historical-limitations/README.md",
+          "sha256": "eefe05b5e2d628c06d7a0857285f69c54d5b6ef5da85da9578c016b66c72f061"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/historical-limitations/feasibility-changes.md",
+          "sha256": "490d4a3cd51c0e9f37284fbcd429d760323fbea820553269e1cef24407ea44d0"
+        }
+      ]
     },
     {
       "id": "R004",
@@ -119,7 +152,14 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/theoretical-feasibility/README.md",
+          "sha256": "386649b7cf0c6bfd10422dbc490e3f57a0b9a34d94ca86a45c4a3de470f70989"
+        }
+      ]
     },
     {
       "id": "R005",
@@ -149,7 +189,19 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/vulnerability-classification/README.md",
+          "sha256": "fa575b092634ced69a22f08f56c6951f37cf0309b57c04f0d84610630c87d95e"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/vulnerability-classification/matrix.csv",
+          "sha256": "df67344a02f2f01a42b8ac8bcedbe2b1898da83162dce6367df7db6defabccb9"
+        }
+      ]
     },
     {
       "id": "R006",
@@ -181,7 +233,19 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/historical-limitations/README.md",
+          "sha256": "eefe05b5e2d628c06d7a0857285f69c54d5b6ef5da85da9578c016b66c72f061"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/historical-limitations/feasibility-changes.md",
+          "sha256": "490d4a3cd51c0e9f37284fbcd429d760323fbea820553269e1cef24407ea44d0"
+        }
+      ]
     },
     {
       "id": "R007",
@@ -211,7 +275,14 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/validation-standard/README.md",
+          "sha256": "f68c347affc72f251941d024c15cf8aaa4ecf531b4bd4cb0acf49942112a8c04"
+        }
+      ]
     },
     {
       "id": "R008",
@@ -249,7 +320,29 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/executive-assessment.md",
+          "sha256": "a59ee27312138d1e59df483889215f9dd695a7647b55f80d849cb708f44f3707"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/gap-analysis/README.md",
+          "sha256": "e0d835483a68419b467620060e2f15e1b20551663db2b28d115eed140e5a8ae9"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/gap-analysis/matrix.csv",
+          "sha256": "498888f55f19460cd45e6822652a213ef04124fb54a5c269f52daa44e4e4d78c"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/phase-02-recommendation.md",
+          "sha256": "6ea3e2f213abf233a67db713a0c5fa94c047f25f8ba8f9aacc447a8daa1ca905"
+        }
+      ]
     },
     {
       "id": "R009",
@@ -280,7 +373,19 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/adversarial-review/README.md",
+          "sha256": "ae2c0ac9f8937119451fa7a5dc759c8bf41920fb06ff4295d569f347afc7463c"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/adversarial-review/blind-review.md",
+          "sha256": "0e86f11875ba7eba6a1042897fef9171a9908a5fa7d1613ff3290fdca95e1b7f"
+        }
+      ]
     },
     {
       "id": "R010",
@@ -314,7 +419,34 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/research-log.md",
+          "sha256": "e7186bb24979bc41e3385e50f97b3e0995b543fe3d79bb42765658f1bc4e2a1b"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/management/delegation-log.md",
+          "sha256": "0bc6292d51b682733e07f1a6c5b0813f2de7de57f339711ce293310a0263be09"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/management/tasks.json",
+          "sha256": "7e0ba89c0c1facec9a4685d5017962f247f80046ec6c45763fc50e8ffd18b23c"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/management/dependencies.json",
+          "sha256": "0e84dc18a494a67352a769f51ee18c8b8a606f8cde2f35a83258b84327db6152"
+        },
+        {
+          "revision": "ra-001-phase-01-submission-v1",
+          "path": "research/management/acceptance-register.json",
+          "sha256": null
+        }
+      ]
     },
     {
       "id": "D001",
@@ -344,7 +476,14 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/executive-assessment.md",
+          "sha256": "a59ee27312138d1e59df483889215f9dd695a7647b55f80d849cb708f44f3707"
+        }
+      ]
     },
     {
       "id": "D002",
@@ -373,7 +512,14 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/literature-review/README.md",
+          "sha256": "01706345ce719ffb20bdfe6932d905df30cb6d9fc051c44d8b208ec5e737c726"
+        }
+      ]
     },
     {
       "id": "D003",
@@ -403,7 +549,19 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/prior-art/README.md",
+          "sha256": "287b0f87521edfa7973fca2d581c73bd891673a8fb4ddae79590e0f8efb67b54"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/prior-art/registry.json",
+          "sha256": "e7fb098832e97aff42c5d143c76a14cf368032dbfdfc33611290bf8ab7e0a9d1"
+        }
+      ]
     },
     {
       "id": "D004",
@@ -434,7 +592,19 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/historical-limitations/README.md",
+          "sha256": "eefe05b5e2d628c06d7a0857285f69c54d5b6ef5da85da9578c016b66c72f061"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/historical-limitations/feasibility-changes.md",
+          "sha256": "490d4a3cd51c0e9f37284fbcd429d760323fbea820553269e1cef24407ea44d0"
+        }
+      ]
     },
     {
       "id": "D005",
@@ -463,7 +633,14 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/theoretical-feasibility/README.md",
+          "sha256": "386649b7cf0c6bfd10422dbc490e3f57a0b9a34d94ca86a45c4a3de470f70989"
+        }
+      ]
     },
     {
       "id": "D006",
@@ -493,7 +670,19 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/vulnerability-classification/README.md",
+          "sha256": "fa575b092634ced69a22f08f56c6951f37cf0309b57c04f0d84610630c87d95e"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/vulnerability-classification/matrix.csv",
+          "sha256": "df67344a02f2f01a42b8ac8bcedbe2b1898da83162dce6367df7db6defabccb9"
+        }
+      ]
     },
     {
       "id": "D007",
@@ -524,7 +713,19 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/gap-analysis/README.md",
+          "sha256": "e0d835483a68419b467620060e2f15e1b20551663db2b28d115eed140e5a8ae9"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/gap-analysis/matrix.csv",
+          "sha256": "498888f55f19460cd45e6822652a213ef04124fb54a5c269f52daa44e4e4d78c"
+        }
+      ]
     },
     {
       "id": "D008",
@@ -553,7 +754,14 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/validation-standard/README.md",
+          "sha256": "f68c347affc72f251941d024c15cf8aaa4ecf531b4bd4cb0acf49942112a8c04"
+        }
+      ]
     },
     {
       "id": "D009",
@@ -583,7 +791,19 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/adversarial-review/README.md",
+          "sha256": "ae2c0ac9f8937119451fa7a5dc759c8bf41920fb06ff4295d569f347afc7463c"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/adversarial-review/blind-review.md",
+          "sha256": "0e86f11875ba7eba6a1042897fef9171a9908a5fa7d1613ff3290fdca95e1b7f"
+        }
+      ]
     },
     {
       "id": "D010",
@@ -613,7 +833,14 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/phase-02-recommendation.md",
+          "sha256": "6ea3e2f213abf233a67db713a0c5fa94c047f25f8ba8f9aacc447a8daa1ca905"
+        }
+      ]
     },
     {
       "id": "D011",
@@ -645,7 +872,29 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/phase-01/research-log.md",
+          "sha256": "e7186bb24979bc41e3385e50f97b3e0995b543fe3d79bb42765658f1bc4e2a1b"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/management/delegation-log.md",
+          "sha256": "0bc6292d51b682733e07f1a6c5b0813f2de7de57f339711ce293310a0263be09"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/management/tasks.json",
+          "sha256": "7e0ba89c0c1facec9a4685d5017962f247f80046ec6c45763fc50e8ffd18b23c"
+        },
+        {
+          "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+          "path": "research/management/dependencies.json",
+          "sha256": "0e84dc18a494a67352a769f51ee18c8b8a606f8cde2f35a83258b84327db6152"
+        }
+      ]
     },
     {
       "id": "D012",
@@ -674,7 +923,14 @@
         "acceptance_date": null,
         "authorization": null,
         "conditions": null
-      }
+      },
+      "repository_references": [
+        {
+          "revision": "ra-001-phase-01-submission-v1",
+          "path": "research/management/acceptance-register.json",
+          "sha256": null
+        }
+      ]
     }
   ],
   "phase_closure": {
