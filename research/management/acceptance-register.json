@@ -1,0 +1,690 @@
+{
+  "schema_version": 1,
+  "submission_id": "RA-001-PHASE-01-01",
+  "submitted_on": "2026-12-14",
+  "repository": {
+    "branch": "main",
+    "remote": null,
+    "submission_tag": "ra-001-phase-01-submission-v1"
+  },
+  "phase_status": "Under Principal Investigator Review",
+  "submissions": [
+    {
+      "id": "R001",
+      "type": "task",
+      "objective": "Investigate foundational and contemporary preventative security research.",
+      "acceptance_criteria": [
+        "Cover the mandated mechanism families, trace primary works and limitations, retain separately classified claims and search record."
+      ],
+      "owner": "Academic literature lead /root/literature",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "L-F01–L-F06 — Six literature findings and 56 source entries cover limitations and established mechanisms.",
+      "supporting_evidence": [
+        "research/phase-01/literature-review/README.md"
+      ],
+      "dependencies": [],
+      "known_limitations": "Targeted review. Published studies were not rerun.",
+      "internal_review": "Director checked scope, anchor integrity and main claims against source excerpts.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "R002",
+      "type": "task",
+      "objective": "Assess academic, open-source and commercial implementations.",
+      "acceptance_criteria": [
+        "Deliver a structured registry with authority, stack, documented effects, changes, cost, deployment, license, evaluation and references."
+      ],
+      "owner": "Systems evidence lead /root/systems",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "S-F01–S-F08 and S-F12 — Registry describes implementations, evidence and trusted boundaries.",
+      "supporting_evidence": [
+        "research/phase-01/prior-art/README.md",
+        "research/phase-01/prior-art/registry.json"
+      ],
+      "dependencies": [],
+      "known_limitations": "Purposive sample. Open market, field efficacy and actual licensing cost remain unmeasured.",
+      "internal_review": "Director checked registry schema, source references and SQL, kernel and verified-sandbox boundaries.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "R003",
+      "type": "task",
+      "objective": "Explain historical adoption and persistent limits.",
+      "acceptance_criteria": [
+        "Distinguish historical engineering limits from theoretical, economic and organizational constraints using comparative examples."
+      ],
+      "owner": "Systems evidence lead /root/systems",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "S-F09–S-F10 — Engineering and deployment barriers improved in particular stacks while fundamental information and trust limits remain.",
+      "supporting_evidence": [
+        "research/phase-01/historical-limitations/README.md",
+        "research/phase-01/historical-limitations/feasibility-changes.md"
+      ],
+      "dependencies": [
+        "R002"
+      ],
+      "known_limitations": "Source studies show mechanisms and constraints. They do not quantify causes of adoption across organizations.",
+      "internal_review": "Director checked separation of dated workloads, current costs and organizational explanations.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "R004",
+      "type": "task",
+      "objective": "Determine which properties can be independently enforced under explicit assumptions.",
+      "acceptance_criteria": [
+        "Provide positive and negative model results covering computability, safety, intent, mediation, confidentiality, trust and composition."
+      ],
+      "owner": "Research Director /root",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "T-F01–T-F11 — Complete mediation permits a bounded safety guarantee. Missing intent, undecidability and liveness create precise conditional limits.",
+      "supporting_evidence": [
+        "research/phase-01/theoretical-feasibility/README.md"
+      ],
+      "dependencies": [],
+      "known_limitations": "The guarantees apply in named models and require separate implementation refinement and deployment evidence.",
+      "internal_review": "A003 reviewed theory and the Director checked primary sources. A-R05 caveat retained.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "R005",
+      "type": "task",
+      "objective": "Map vulnerability classes to underlying invariants and effects.",
+      "acceptance_criteria": [
+        "Cover the twelve requested classes with intent, mechanism, potential guarantee, constraints and CWE references in Markdown and CSV."
+      ],
+      "owner": "Research Director /root",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "V01–V12 — Twelve class or outcome entries map to distinct, sometimes overlapping properties.",
+      "supporting_evidence": [
+        "research/phase-01/vulnerability-classification/README.md",
+        "research/phase-01/vulnerability-classification/matrix.csv"
+      ],
+      "dependencies": [
+        "R004"
+      ],
+      "known_limitations": "CWE categories can contain multiple properties. Representative IDs do not imply exhaustive coverage.",
+      "internal_review": "Director checked readability, source mapping and matching matrix rows.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "R006",
+      "type": "task",
+      "objective": "Assess technical changes and their effect on feasibility.",
+      "acceptance_criteria": [
+        "Cover compute, hardware, runtime and kernel, compiler, virtualization, verification, testing, AI and provenance with empirical scope and remaining limits."
+      ],
+      "owner": "Systems evidence lead /root/systems",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "S-F11 — Engineering and deployment barriers improved in particular stacks while fundamental information and trust limits remain.",
+      "supporting_evidence": [
+        "research/phase-01/historical-limitations/README.md",
+        "research/phase-01/historical-limitations/feasibility-changes.md"
+      ],
+      "dependencies": [
+        "R001",
+        "R002",
+        "R003"
+      ],
+      "known_limitations": "Mechanism evidence spans different platforms and workloads. Cross-platform cost and generalization remain open.",
+      "internal_review": "Director verified that examples identify the earlier constraint and the residual assumption.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "R007",
+      "type": "task",
+      "objective": "Define reproducible standards for invariant validation and prospective evidence.",
+      "acceptance_criteria": [
+        "Specify baseline, observation, intervention, incumbent, reversal, independent adjudication, holdouts, prospective freeze, attribution, functional checks and residual risks."
+      ],
+      "owner": "Research Director /root",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "EV-01–EV-04 — Validated-by-design controls, cohort registration, independent review and attributable evidence rules specified.",
+      "supporting_evidence": [
+        "research/phase-01/validation-standard/README.md"
+      ],
+      "dependencies": [
+        "R004",
+        "R005"
+      ],
+      "known_limitations": "Method proposed. Cohort size, case eligibility yield, operational and prospective efficacy unverified.",
+      "internal_review": "A003 verified scope of checkpoint observations and public availability versus timestamp; A-R01/A-R04 resolved for design.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "R008",
+      "type": "task",
+      "objective": "Identify, rank and recommend defensible residual research opportunities.",
+      "acceptance_criteria": [
+        "Tie ranked candidates to prior art and falsification and propose no more than three bounded directions with evidence and cost boundaries."
+      ],
+      "owner": "Research Director /root",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "F001–F005 and G01–G06 — Scoped guarantees are established. Recommend one conditional evidence-method comparison. Six directions ranked. The only selected candidate is an incremental deployment-review comparison. One comparison of existing Linux confinement assurance, with explicit early stop and limited outcomes.",
+      "supporting_evidence": [
+        "research/phase-01/executive-assessment.md",
+        "research/phase-01/gap-analysis/README.md",
+        "research/phase-01/gap-analysis/matrix.csv",
+        "research/phase-01/phase-02-recommendation.md"
+      ],
+      "dependencies": [
+        "R001",
+        "R002",
+        "R003",
+        "R004",
+        "R005",
+        "R006",
+        "R007"
+      ],
+      "known_limitations": "Only G01 proposed conditionally. Novelty, benefit, transfer and return remain unverified.",
+      "internal_review": "A003 reviewed the actual assessment, gap ranking and recommendation and confirmed revisions with unresolved comparator risk.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "R009",
+      "type": "task",
+      "objective": "Challenge hypothesis, novelty and measurement independently.",
+      "acceptance_criteria": [
+        "Preserve blind-stage review, critique exact draft revisions, document counterevidence, recheck material revisions and preserve dissent."
+      ],
+      "owner": "Adversarial reviewer /root/adversarial",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "A-F01–A-F09 and A-R01–A-R06 — Blind assessment and revision-specific independent review preserved. Conditional support survives the adversarial challenge.",
+      "supporting_evidence": [
+        "research/phase-01/adversarial-review/README.md",
+        "research/phase-01/adversarial-review/blind-review.md"
+      ],
+      "dependencies": [
+        "R008",
+        "R007"
+      ],
+      "known_limitations": "Separate AI session and blinded first stage. No external reviewer or independent science replication.",
+      "internal_review": "Director acted on material objections including the final workload-specific source correction. The Director checked the final Brandt single-workload attribution against Runtime Measurements.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "R010",
+      "type": "task",
+      "objective": "Maintain operational records and submit exact Phase 1 research for acceptance.",
+      "acceptance_criteria": [
+        "Integrate all artifacts, record execution, validate dependencies and references, and submit an auditable revision with PI decisions pending."
+      ],
+      "owner": "Research Director /root",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "DEC-01–DEC-06 and verification log — Assigned roles, issued instructions, task status, decisions and dependencies preserved locally. Explicit task and deliverable acceptance submissions bound to the local release snapshot.",
+      "supporting_evidence": [
+        "research/phase-01/research-log.md",
+        "research/management/delegation-log.md",
+        "research/management/tasks.json",
+        "research/management/dependencies.json",
+        "research/management/acceptance-register.json"
+      ],
+      "dependencies": [
+        "R008",
+        "R009"
+      ],
+      "known_limitations": "Local Git only. Official acceptance, closure and Phase 2 authorization are PI decisions.",
+      "internal_review": "Director checked package integrity and that acceptance state remains pending.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "D001",
+      "type": "deliverable",
+      "objective": "Executive research assessment",
+      "acceptance_criteria": [
+        "Provide the evidence-based executive finding and a qualified continuation decision."
+      ],
+      "owner": "Research Director /root",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "Scoped guarantees are established. Recommend one conditional evidence-method comparison.",
+      "supporting_evidence": [
+        "research/phase-01/executive-assessment.md"
+      ],
+      "dependencies": [
+        "R008",
+        "R009"
+      ],
+      "known_limitations": "Targeted evidence. Economics and workflow benefit remain unverified.",
+      "internal_review": "A003 reviewed the actual assessment, gap ranking and recommendation and confirmed revisions with unresolved comparator risk.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "D002",
+      "type": "deliverable",
+      "objective": "Academic literature review",
+      "acceptance_criteria": [
+        "Cover the requested academic families with source-level traceability and counterevidence."
+      ],
+      "owner": "Academic literature lead /root/literature",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "Six literature findings and 56 source entries cover limitations and established mechanisms.",
+      "supporting_evidence": [
+        "research/phase-01/literature-review/README.md"
+      ],
+      "dependencies": [
+        "R001"
+      ],
+      "known_limitations": "Source review with limited replication and no systematic literature census.",
+      "internal_review": "Director checked scope, anchor integrity and main claims against source excerpts.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "D003",
+      "type": "deliverable",
+      "objective": "Prior-art registry",
+      "acceptance_criteria": [
+        "Provide a machine-readable cross-sector inventory with qualified evidence and provenance."
+      ],
+      "owner": "Systems evidence lead /root/systems",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "Registry describes implementations, evidence and trusted boundaries.",
+      "supporting_evidence": [
+        "research/phase-01/prior-art/README.md",
+        "research/phase-01/prior-art/registry.json"
+      ],
+      "dependencies": [
+        "R002"
+      ],
+      "known_limitations": "Purposive set. Product costs and field efficacy not measured.",
+      "internal_review": "Director checked registry schema, source references and SQL, kernel and verified-sandbox boundaries.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "D004",
+      "type": "deliverable",
+      "objective": "Historical limitation analysis",
+      "acceptance_criteria": [
+        "Separate historical engineering trade-offs from enduring constraints and identify recent changes."
+      ],
+      "owner": "Systems evidence lead /root/systems",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "Engineering and deployment barriers improved in particular stacks while fundamental information and trust limits remain.",
+      "supporting_evidence": [
+        "research/phase-01/historical-limitations/README.md",
+        "research/phase-01/historical-limitations/feasibility-changes.md"
+      ],
+      "dependencies": [
+        "R003",
+        "R006"
+      ],
+      "known_limitations": "Source support varies by workload and environment.",
+      "internal_review": "Director checked separation of dated workloads, current costs and organizational explanations. Director verified that examples identify the earlier constraint and the residual assumption.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "D005",
+      "type": "deliverable",
+      "objective": "Theoretical feasibility report",
+      "acceptance_criteria": [
+        "Provide precise feasibility and impossibility under explicit assumptions."
+      ],
+      "owner": "Research Director /root",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "Complete mediation permits a bounded safety guarantee. Missing intent, undecidability and liveness create precise conditional limits.",
+      "supporting_evidence": [
+        "research/phase-01/theoretical-feasibility/README.md"
+      ],
+      "dependencies": [
+        "R004"
+      ],
+      "known_limitations": "Model-level results require proof-to-deployment correspondence.",
+      "internal_review": "A003 reviewed theory and the Director checked primary sources. A-R05 caveat retained.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "D006",
+      "type": "deliverable",
+      "objective": "Vulnerability-to-invariant matrix",
+      "acceptance_criteria": [
+        "Cover the twelve requested classes in aligned readable and machine-readable matrices."
+      ],
+      "owner": "Research Director /root",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "Twelve class or outcome entries map to distinct, sometimes overlapping properties.",
+      "supporting_evidence": [
+        "research/phase-01/vulnerability-classification/README.md",
+        "research/phase-01/vulnerability-classification/matrix.csv"
+      ],
+      "dependencies": [
+        "R005"
+      ],
+      "known_limitations": "Representative CWE mapping, not whole-taxonomy exhaustiveness.",
+      "internal_review": "Director checked readability, source mapping and matching matrix rows.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "D007",
+      "type": "deliverable",
+      "objective": "Research gap matrix",
+      "acceptance_criteria": [
+        "Rank residual opportunities on evidence, significance and feasibility with falsification criteria."
+      ],
+      "owner": "Research Director /root",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "Six directions ranked. The only selected candidate is an incremental deployment-review comparison.",
+      "supporting_evidence": [
+        "research/phase-01/gap-analysis/README.md",
+        "research/phase-01/gap-analysis/matrix.csv"
+      ],
+      "dependencies": [
+        "R008",
+        "R009"
+      ],
+      "known_limitations": "Nearest literature limits the gap. Incremental scientific novelty remains unverified.",
+      "internal_review": "A003 reviewed the actual assessment, gap ranking and recommendation and confirmed revisions with unresolved comparator risk.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "D008",
+      "type": "deliverable",
+      "objective": "Experimental validation standard",
+      "acceptance_criteria": [
+        "Define controlled, reproducible, attributable validation and prospective evidence limitations."
+      ],
+      "owner": "Research Director /root",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "Validated-by-design controls, cohort registration, independent review and attributable evidence rules specified.",
+      "supporting_evidence": [
+        "research/phase-01/validation-standard/README.md"
+      ],
+      "dependencies": [
+        "R007"
+      ],
+      "known_limitations": "Protocol design only. No prospective observation or field evaluation.",
+      "internal_review": "A003 verified scope of checkpoint observations and public availability versus timestamp; A-R01/A-R04 resolved for design.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "D009",
+      "type": "deliverable",
+      "objective": "Independent adversarial review",
+      "acceptance_criteria": [
+        "Preserve an independently written blind review and revision-specific challenge with recorded disposition."
+      ],
+      "owner": "Adversarial reviewer /root/adversarial",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "Blind assessment and revision-specific independent review preserved. Conditional support survives the adversarial challenge.",
+      "supporting_evidence": [
+        "research/phase-01/adversarial-review/README.md",
+        "research/phase-01/adversarial-review/blind-review.md"
+      ],
+      "dependencies": [
+        "R009"
+      ],
+      "known_limitations": "Review independence is at the AI session and assignment level.",
+      "internal_review": "Director acted on material objections including the final workload-specific source correction.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "D010",
+      "type": "deliverable",
+      "objective": "Phase 2 recommendation",
+      "acceptance_criteria": [
+        "Recommend at most three bounded research directions and define success, failure, costs and early stop."
+      ],
+      "owner": "Research Director /root",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "One comparison of existing Linux confinement assurance, with explicit early stop and limited outcomes.",
+      "supporting_evidence": [
+        "research/phase-01/phase-02-recommendation.md"
+      ],
+      "dependencies": [
+        "R008",
+        "R009"
+      ],
+      "known_limitations": "Positive signal, reviewer availability, commercial value and transfer remain unverified.",
+      "internal_review": "A003 reviewed the actual assessment, gap ranking and recommendation and confirmed revisions with unresolved comparator risk.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "D011",
+      "type": "deliverable",
+      "objective": "Execution and delegation record",
+      "acceptance_criteria": [
+        "Record actual execution, responsibilities, reviews, dependency relationships and repo operations."
+      ],
+      "owner": "Research Director /root",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "Assigned roles, issued instructions, task status, decisions and dependencies preserved locally.",
+      "supporting_evidence": [
+        "research/phase-01/research-log.md",
+        "research/management/delegation-log.md",
+        "research/management/tasks.json",
+        "research/management/dependencies.json"
+      ],
+      "dependencies": [
+        "R010"
+      ],
+      "known_limitations": "No remote, hosted checks or publication.",
+      "internal_review": "Director checked package integrity and that acceptance state remains pending.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    },
+    {
+      "id": "D012",
+      "type": "deliverable",
+      "objective": "PI acceptance register",
+      "acceptance_criteria": [
+        "Bind all required task and artifact submissions to exact scope and revisions with PI fields pending."
+      ],
+      "owner": "Research Director /root",
+      "operational_status": "Ready for Acceptance",
+      "summary_of_findings": "Explicit task and deliverable acceptance submissions bound to the local release snapshot.",
+      "supporting_evidence": [
+        "research/management/acceptance-register.json"
+      ],
+      "dependencies": [
+        "R010"
+      ],
+      "known_limitations": "PI decision, acceptance date and authorization are pending.",
+      "internal_review": "Director checked package integrity and that acceptance state remains pending.",
+      "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
+      "acceptance_status": "Pending PI decision",
+      "principal_investigator": {
+        "decision": null,
+        "accepted_revision": null,
+        "evidence_reviewed": null,
+        "acceptance_date": null,
+        "authorization": null,
+        "conditions": null
+      }
+    }
+  ],
+  "phase_closure": {
+    "status": "Awaiting PI action",
+    "authorized_by": null,
+    "date": null
+  },
+  "phase_02_authorization": {
+    "status": "Awaiting separate PI decision. Phase 2 has not started.",
+    "authorized_by": null,
+    "date": null
+  }
+}

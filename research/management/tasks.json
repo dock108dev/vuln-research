@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "assignment": "RA-001",
+  "through": "2026-12-14",
+  "phase_status": "Under Principal Investigator Review",
+  "tasks": [
+    {
+      "id": "R001",
+      "assignment_id": "A001",
+      "owner": "Academic literature lead /root/literature",
+      "objective": "Investigate foundational and contemporary preventative security research.",
+      "acceptance_criteria": [
+        "Cover the mandated mechanism families, trace primary works and limitations, retain separately classified claims and search record."
+      ],
+      "dependencies": [],
+      "deliverables": [
+        "D002"
+      ],
+      "evidence_references": [
+        "research/phase-01/literature-review/README.md"
+      ],
+      "finding_references": "L-F01–L-F06",
+      "status": "Ready for Acceptance",
+      "known_limitations": "Targeted review. Published studies were not rerun.",
+      "internal_review": "Director checked scope, anchor integrity and main claims against source excerpts.",
+      "status_history": [
+        {
+          "date": "2026-12-14",
+          "status": "Assigned",
+          "basis": "A001"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "In Progress",
+          "basis": "Research execution and evidence collection"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Under Review",
+          "basis": "Technical review and evidence integration"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Ready for Acceptance",
+          "basis": "Exact scope submitted for PI review"
+        }
+      ]
+    },
+    {
+      "id": "R002",
+      "assignment_id": "A002",
+      "owner": "Systems evidence lead /root/systems",
+      "objective": "Assess academic, open-source and commercial implementations.",
+      "acceptance_criteria": [
+        "Deliver a structured registry with authority, stack, documented effects, changes, cost, deployment, license, evaluation and references."
+      ],
+      "dependencies": [],
+      "deliverables": [
+        "D003"
+      ],
+      "evidence_references": [
+        "research/phase-01/prior-art/README.md",
+        "research/phase-01/prior-art/registry.json"
+      ],
+      "finding_references": "S-F01–S-F08 and S-F12",
+      "status": "Ready for Acceptance",
+      "known_limitations": "Purposive sample. Open market, field efficacy and actual licensing cost remain unmeasured.",
+      "internal_review": "Director checked registry schema, source references and SQL, kernel and verified-sandbox boundaries.",
+      "status_history": [
+        {
+          "date": "2026-12-14",
+          "status": "Assigned",
+          "basis": "A002"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "In Progress",
+          "basis": "Research execution and evidence collection"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Under Review",
+          "basis": "Technical review and evidence integration"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Ready for Acceptance",
+          "basis": "Exact scope submitted for PI review"
+        }
+      ]
+    },
+    {
+      "id": "R003",
+      "assignment_id": "A002",
+      "owner": "Systems evidence lead /root/systems",
+      "objective": "Explain historical adoption and persistent limits.",
+      "acceptance_criteria": [
+        "Distinguish historical engineering limits from theoretical, economic and organizational constraints using comparative examples."
+      ],
+      "dependencies": [
+        "R002"
+      ],
+      "deliverables": [
+        "D004"
+      ],
+      "evidence_references": [
+        "research/phase-01/historical-limitations/README.md",
+        "research/phase-01/historical-limitations/feasibility-changes.md"
+      ],
+      "finding_references": "S-F09–S-F10",
+      "status": "Ready for Acceptance",
+      "known_limitations": "Source studies show mechanisms and constraints. They do not quantify causes of adoption across organizations.",
+      "internal_review": "Director checked separation of dated workloads, current costs and organizational explanations.",
+      "status_history": [
+        {
+          "date": "2026-12-14",
+          "status": "Assigned",
+          "basis": "A002"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "In Progress",
+          "basis": "Research execution and evidence collection"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Under Review",
+          "basis": "Technical review and evidence integration"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Ready for Acceptance",
+          "basis": "Exact scope submitted for PI review"
+        }
+      ]
+    },
+    {
+      "id": "R004",
+      "assignment_id": "A000",
+      "owner": "Research Director /root",
+      "objective": "Determine which properties can be independently enforced under explicit assumptions.",
+      "acceptance_criteria": [
+        "Provide positive and negative model results covering computability, safety, intent, mediation, confidentiality, trust and composition."
+      ],
+      "dependencies": [],
+      "deliverables": [
+        "D005"
+      ],
+      "evidence_references": [
+        "research/phase-01/theoretical-feasibility/README.md"
+      ],
+      "finding_references": "T-F01–T-F11",
+      "status": "Ready for Acceptance",
+      "known_limitations": "The guarantees apply in named models and require separate implementation refinement and deployment evidence.",
+      "internal_review": "A003 reviewed theory and the Director checked primary sources. A-R05 caveat retained.",
+      "status_history": [
+        {
+          "date": "2026-12-14",
+          "status": "Assigned",
+          "basis": "A000"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "In Progress",
+          "basis": "Research execution and evidence collection"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Under Review",
+          "basis": "Technical review and evidence integration"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Ready for Acceptance",
+          "basis": "Exact scope submitted for PI review"
+        }
+      ]
+    },
+    {
+      "id": "R005",
+      "assignment_id": "A000",
+      "owner": "Research Director /root",
+      "objective": "Map vulnerability classes to underlying invariants and effects.",
+      "acceptance_criteria": [
+        "Cover the twelve requested classes with intent, mechanism, potential guarantee, constraints and CWE references in Markdown and CSV."
+      ],
+      "dependencies": [
+        "R004"
+      ],
+      "deliverables": [
+        "D006"
+      ],
+      "evidence_references": [
+        "research/phase-01/vulnerability-classification/README.md",
+        "research/phase-01/vulnerability-classification/matrix.csv"
+      ],
+      "finding_references": "V01–V12",
+      "status": "Ready for Acceptance",
+      "known_limitations": "CWE categories can contain multiple properties. Representative IDs do not imply exhaustive coverage.",
+      "internal_review": "Director checked readability, source mapping and matching matrix rows.",
+      "status_history": [
+        {
+          "date": "2026-12-14",
+          "status": "Assigned",
+          "basis": "A000"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "In Progress",
+          "basis": "Research execution and evidence collection"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Under Review",
+          "basis": "Technical review and evidence integration"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Ready for Acceptance",
+          "basis": "Exact scope submitted for PI review"
+        }
+      ]
+    },
+    {
+      "id": "R006",
+      "assignment_id": "A002",
+      "owner": "Systems evidence lead /root/systems",
+      "objective": "Assess technical changes and their effect on feasibility.",
+      "acceptance_criteria": [
+        "Cover compute, hardware, runtime and kernel, compiler, virtualization, verification, testing, AI and provenance with empirical scope and remaining limits."
+      ],
+      "dependencies": [
+        "R001",
+        "R002",
+        "R003"
+      ],
+      "deliverables": [
+        "D004"
+      ],
+      "evidence_references": [
+        "research/phase-01/historical-limitations/README.md",
+        "research/phase-01/historical-limitations/feasibility-changes.md"
+      ],
+      "finding_references": "S-F11",
+      "status": "Ready for Acceptance",
+      "known_limitations": "Mechanism evidence spans different platforms and workloads. Cross-platform cost and generalization remain open.",
+      "internal_review": "Director verified that examples identify the earlier constraint and the residual assumption.",
+      "status_history": [
+        {
+          "date": "2026-12-14",
+          "status": "Assigned",
+          "basis": "A002"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "In Progress",
+          "basis": "Research execution and evidence collection"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Under Review",
+          "basis": "Technical review and evidence integration"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Ready for Acceptance",
+          "basis": "Exact scope submitted for PI review"
+        }
+      ]
+    },
+    {
+      "id": "R007",
+      "assignment_id": "A000",
+      "owner": "Research Director /root",
+      "objective": "Define reproducible standards for invariant validation and prospective evidence.",
+      "acceptance_criteria": [
+        "Specify baseline, observation, intervention, incumbent, reversal, independent adjudication, holdouts, prospective freeze, attribution, functional checks and residual risks."
+      ],
+      "dependencies": [
+        "R004",
+        "R005"
+      ],
+      "deliverables": [
+        "D008"
+      ],
+      "evidence_references": [
+        "research/phase-01/validation-standard/README.md"
+      ],
+      "finding_references": "EV-01–EV-04",
+      "status": "Ready for Acceptance",
+      "known_limitations": "Method proposed. Cohort size, case eligibility yield, operational and prospective efficacy unverified.",
+      "internal_review": "A003 verified scope of checkpoint observations and public availability versus timestamp; A-R01/A-R04 resolved for design.",
+      "status_history": [
+        {
+          "date": "2026-12-14",
+          "status": "Assigned",
+          "basis": "A000"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "In Progress",
+          "basis": "Research execution and evidence collection"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Under Review",
+          "basis": "Technical review and evidence integration"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Ready for Acceptance",
+          "basis": "Exact scope submitted for PI review"
+        }
+      ]
+    },
+    {
+      "id": "R008",
+      "assignment_id": "A000",
+      "owner": "Research Director /root",
+      "objective": "Identify, rank and recommend defensible residual research opportunities.",
+      "acceptance_criteria": [
+        "Tie ranked candidates to prior art and falsification and propose no more than three bounded directions with evidence and cost boundaries."
+      ],
+      "dependencies": [
+        "R001",
+        "R002",
+        "R003",
+        "R004",
+        "R005",
+        "R006",
+        "R007"
+      ],
+      "deliverables": [
+        "D001",
+        "D007",
+        "D010"
+      ],
+      "evidence_references": [
+        "research/phase-01/executive-assessment.md",
+        "research/phase-01/gap-analysis/README.md",
+        "research/phase-01/gap-analysis/matrix.csv",
+        "research/phase-01/phase-02-recommendation.md"
+      ],
+      "finding_references": "F001–F005 and G01–G06",
+      "status": "Ready for Acceptance",
+      "known_limitations": "Only G01 proposed conditionally. Novelty, benefit, transfer and return remain unverified.",
+      "internal_review": "A003 reviewed the actual assessment, gap ranking and recommendation and confirmed revisions with unresolved comparator risk.",
+      "status_history": [
+        {
+          "date": "2026-12-14",
+          "status": "Assigned",
+          "basis": "A000"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "In Progress",
+          "basis": "Research execution and evidence collection"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Under Review",
+          "basis": "Technical review and evidence integration"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Ready for Acceptance",
+          "basis": "Exact scope submitted for PI review"
+        }
+      ]
+    },
+    {
+      "id": "R009",
+      "assignment_id": "A003",
+      "owner": "Adversarial reviewer /root/adversarial",
+      "objective": "Challenge hypothesis, novelty and measurement independently.",
+      "acceptance_criteria": [
+        "Preserve blind-stage review, critique exact draft revisions, document counterevidence, recheck material revisions and preserve dissent."
+      ],
+      "dependencies": [
+        "R008",
+        "R007"
+      ],
+      "deliverables": [
+        "D009"
+      ],
+      "evidence_references": [
+        "research/phase-01/adversarial-review/README.md",
+        "research/phase-01/adversarial-review/blind-review.md"
+      ],
+      "finding_references": "A-F01–A-F09 and A-R01–A-R06",
+      "status": "Ready for Acceptance",
+      "known_limitations": "Separate AI session and blinded first stage. No external reviewer or independent science replication.",
+      "internal_review": "Director acted on material objections including the final workload-specific source correction.",
+      "status_history": [
+        {
+          "date": "2026-12-14",
+          "status": "Assigned",
+          "basis": "A003"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "In Progress",
+          "basis": "Research execution and evidence collection"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Under Review",
+          "basis": "Technical review and evidence integration"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Ready for Acceptance",
+          "basis": "Exact scope submitted for PI review"
+        }
+      ]
+    },
+    {
+      "id": "R010",
+      "assignment_id": "A000",
+      "owner": "Research Director /root",
+      "objective": "Maintain operational records and submit exact Phase 1 research for acceptance.",
+      "acceptance_criteria": [
+        "Integrate all artifacts, record execution, validate dependencies and references, and submit an auditable revision with PI decisions pending."
+      ],
+      "dependencies": [
+        "R008",
+        "R009"
+      ],
+      "deliverables": [
+        "D011",
+        "D012"
+      ],
+      "evidence_references": [
+        "research/phase-01/research-log.md",
+        "research/management/delegation-log.md",
+        "research/management/tasks.json",
+        "research/management/dependencies.json",
+        "research/management/acceptance-register.json"
+      ],
+      "finding_references": "DEC-01–DEC-06 and verification log",
+      "status": "Ready for Acceptance",
+      "known_limitations": "Local Git only. Official acceptance, closure and Phase 2 authorization are PI decisions.",
+      "internal_review": "Director checked package integrity and that acceptance state remains pending.",
+      "status_history": [
+        {
+          "date": "2026-12-14",
+          "status": "Assigned",
+          "basis": "A000"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "In Progress",
+          "basis": "Research execution and evidence collection"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Under Review",
+          "basis": "Technical review and evidence integration"
+        },
+        {
+          "date": "2026-12-14",
+          "status": "Ready for Acceptance",
+          "basis": "Exact scope submitted for PI review"
+        }
+      ]
+    }
+  ]
+}

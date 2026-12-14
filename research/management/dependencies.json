@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "independent_starts": [
+    "R001",
+    "R002",
+    "R004",
+    "R009 blind stage",
+    "R010 setup"
+  ],
+  "acceptance_rule": "Dependent work used operational or provisional results pending PI acceptance. No upstream acceptance had occurred at submission. Reassess transitive dependents if evidence, scope or an acceptance decision changes.",
+  "stage_note": "R009 dependencies apply to actual artifact review only. Its blind stage preceded access to the draft synthesis. R010 dependencies apply to integration and submission.",
+  "edges": [
+    {
+      "upstream": "R002",
+      "downstream": "R003",
+      "reassess_if_upstream_changes": true
+    },
+    {
+      "upstream": "R004",
+      "downstream": "R005",
+      "reassess_if_upstream_changes": true
+    },
+    {
+      "upstream": "R001",
+      "downstream": "R006",
+      "reassess_if_upstream_changes": true
+    },
+    {
+      "upstream": "R002",
+      "downstream": "R006",
+      "reassess_if_upstream_changes": true
+    },
+    {
+      "upstream": "R003",
+      "downstream": "R006",
+      "reassess_if_upstream_changes": true
+    },
+    {
+      "upstream": "R004",
+      "downstream": "R007",
+      "reassess_if_upstream_changes": true
+    },
+    {
+      "upstream": "R005",
+      "downstream": "R007",
+      "reassess_if_upstream_changes": true
+    },
+    {
+      "upstream": "R001",
+      "downstream": "R008",
+      "reassess_if_upstream_changes": true
+    },
+    {
+      "upstream": "R002",
+      "downstream": "R008",
+      "reassess_if_upstream_changes": true
+    },
+    {
+      "upstream": "R003",
+      "downstream": "R008",
+      "reassess_if_upstream_changes": true
+    },
+    {
+      "upstream": "R004",
+      "downstream": "R008",
+      "reassess_if_upstream_changes": true
+    },
+    {
+      "upstream": "R005",
+      "downstream": "R008",
+      "reassess_if_upstream_changes": true
+    },
+    {
+      "upstream": "R006",
+      "downstream": "R008",
+      "reassess_if_upstream_changes": true
+    },
+    {
+      "upstream": "R007",
+      "downstream": "R008",
+      "reassess_if_upstream_changes": true
+    },
+    {
+      "upstream": "R008",
+      "downstream": "R009",
+      "reassess_if_upstream_changes": true
+    },
+    {
+      "upstream": "R007",
+      "downstream": "R009",
+      "reassess_if_upstream_changes": true
+    },
+    {
+      "upstream": "R008",
+      "downstream": "R010",
+      "reassess_if_upstream_changes": true
+    },
+    {
+      "upstream": "R009",
+      "downstream": "R010",
+      "reassess_if_upstream_changes": true
+    }
+  ]
+}

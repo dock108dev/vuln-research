@@ -1,0 +1,10 @@
+# Research decisions
+
+| ID | Decision | Evidence and implication |
+|---|---|---|
+| DEC-01 | Use a single canonical local Git repo and separate research and PI statuses. | The supplied directory was empty and no remote existed. Record integration with revisions and leave external state unasserted. |
+| DEC-02 | Exclude universal intent-free prevention from a continuation hypothesis. | T-F02 gives two finite worlds with identical observations and incompatible valid decisions. Additional computation cannot resolve unavailable authority. |
+| DEC-03 | Replace SQL retrofit as the primary candidate with a comparative operating-system assurance study. | Native SQL allowlists, SEPTIC, SQLBlock, Qapla and Ote already address substantial parts of that proposal. Authenticated database intent remains important and scope dependent. [Prior art](../phase-01/prior-art/README.md) |
+| DEC-04 | Use competent native assessment as comparator and restrict pilot outcomes to named fixture state at registered checkpoints. | Independent objections A-R01–A-R03 found oracle scope, reviewer effects and incumbent assessment practice could otherwise invalidate interpretation. Include native self-tests and effect checks on both arms. [Adversarial review](../phase-01/adversarial-review/README.md) |
+| DEC-05 | Require separate prospective ordering, public retrievability and mechanism-effect attribution. | Date of artifact presence and date of release are distinct. The future-case classification and denominator also affect conclusions. [Validation standard](../phase-01/validation-standard/README.md) |
+| DEC-06 | Submit one conditional pilot for possible future authorization, without a waiting window. | The earliest negative comparison or demonstrated incumbent equivalence terminates the incremental question. A completed calibration may already resolve it. Phase 1 reaches PI review on research artifact quality, evidence traceability and the verified decision package. [Recommendation](../phase-01/phase-02-recommendation.md) |
