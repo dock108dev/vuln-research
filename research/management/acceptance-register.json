@@ -9,7 +9,7 @@
     "evidence_commit": "bafb906a4195ff87e420000744bd26480e04142d",
     "revision_rule": "Evidence paths are pinned to the base commit and SHA-256. The register itself is pinned by path at the annotated submission tag to avoid self-reference."
   },
-  "phase_status": "Under Principal Investigator Review",
+  "phase_status": "Officially Complete",
   "submissions": [
     {
       "id": "R001",
@@ -19,7 +19,7 @@
         "Cover the mandated mechanism families, trace primary works and limitations, retain separately classified claims and search record."
       ],
       "owner": "Academic literature lead /root/literature",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "L-F01–L-F06 — Six literature findings and 56 source entries cover limitations and established mechanisms.",
       "supporting_evidence": [
         "research/phase-01/literature-review/README.md"
@@ -28,13 +28,29 @@
       "known_limitations": "Targeted review. Published studies were not rerun.",
       "internal_review": "Director checked scope, anchor integrity and main claims against source excerpts.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/literature-review/README.md",
+              "sha256": "01706345ce719ffb20bdfe6932d905df30cb6d9fc051c44d8b208ec5e737c726"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/literature-review/README.md"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -53,7 +69,7 @@
         "Deliver a structured registry with authority, stack, documented effects, changes, cost, deployment, license, evaluation and references."
       ],
       "owner": "Systems evidence lead /root/systems",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "S-F01–S-F08 and S-F12 — Registry describes implementations, evidence and trusted boundaries.",
       "supporting_evidence": [
         "research/phase-01/prior-art/README.md",
@@ -63,13 +79,35 @@
       "known_limitations": "Purposive sample. Open market, field efficacy and actual licensing cost remain unmeasured.",
       "internal_review": "Director checked registry schema, source references and SQL, kernel and verified-sandbox boundaries.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/prior-art/README.md",
+              "sha256": "287b0f87521edfa7973fca2d581c73bd891673a8fb4ddae79590e0f8efb67b54"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/prior-art/registry.json",
+              "sha256": "e7fb098832e97aff42c5d143c76a14cf368032dbfdfc33611290bf8ab7e0a9d1"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/prior-art/README.md",
+            "research/phase-01/prior-art/registry.json"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -93,7 +131,7 @@
         "Distinguish historical engineering limits from theoretical, economic and organizational constraints using comparative examples."
       ],
       "owner": "Systems evidence lead /root/systems",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "S-F09–S-F10 — Engineering and deployment barriers improved in particular stacks while fundamental information and trust limits remain.",
       "supporting_evidence": [
         "research/phase-01/historical-limitations/README.md",
@@ -105,13 +143,35 @@
       "known_limitations": "Source studies show mechanisms and constraints. They do not quantify causes of adoption across organizations.",
       "internal_review": "Director checked separation of dated workloads, current costs and organizational explanations.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/historical-limitations/README.md",
+              "sha256": "eefe05b5e2d628c06d7a0857285f69c54d5b6ef5da85da9578c016b66c72f061"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/historical-limitations/feasibility-changes.md",
+              "sha256": "490d4a3cd51c0e9f37284fbcd429d760323fbea820553269e1cef24407ea44d0"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/historical-limitations/README.md",
+            "research/phase-01/historical-limitations/feasibility-changes.md"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -135,7 +195,7 @@
         "Provide positive and negative model results covering computability, safety, intent, mediation, confidentiality, trust and composition."
       ],
       "owner": "Research Director /root",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "T-F01–T-F11 — Complete mediation permits a bounded safety guarantee. Missing intent, undecidability and liveness create precise conditional limits.",
       "supporting_evidence": [
         "research/phase-01/theoretical-feasibility/README.md"
@@ -144,13 +204,29 @@
       "known_limitations": "The guarantees apply in named models and require separate implementation refinement and deployment evidence.",
       "internal_review": "A003 reviewed theory and the Director checked primary sources. A-R05 caveat retained.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/theoretical-feasibility/README.md",
+              "sha256": "386649b7cf0c6bfd10422dbc490e3f57a0b9a34d94ca86a45c4a3de470f70989"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/theoretical-feasibility/README.md"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -169,7 +245,7 @@
         "Cover the twelve requested classes with intent, mechanism, potential guarantee, constraints and CWE references in Markdown and CSV."
       ],
       "owner": "Research Director /root",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "V01–V12 — Twelve class or outcome entries map to distinct, sometimes overlapping properties.",
       "supporting_evidence": [
         "research/phase-01/vulnerability-classification/README.md",
@@ -181,13 +257,35 @@
       "known_limitations": "CWE categories can contain multiple properties. Representative IDs do not imply exhaustive coverage.",
       "internal_review": "Director checked readability, source mapping and matching matrix rows.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/vulnerability-classification/README.md",
+              "sha256": "fa575b092634ced69a22f08f56c6951f37cf0309b57c04f0d84610630c87d95e"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/vulnerability-classification/matrix.csv",
+              "sha256": "df67344a02f2f01a42b8ac8bcedbe2b1898da83162dce6367df7db6defabccb9"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/vulnerability-classification/README.md",
+            "research/phase-01/vulnerability-classification/matrix.csv"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -211,7 +309,7 @@
         "Cover compute, hardware, runtime and kernel, compiler, virtualization, verification, testing, AI and provenance with empirical scope and remaining limits."
       ],
       "owner": "Systems evidence lead /root/systems",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "S-F11 — Engineering and deployment barriers improved in particular stacks while fundamental information and trust limits remain.",
       "supporting_evidence": [
         "research/phase-01/historical-limitations/README.md",
@@ -225,13 +323,35 @@
       "known_limitations": "Mechanism evidence spans different platforms and workloads. Cross-platform cost and generalization remain open.",
       "internal_review": "Director verified that examples identify the earlier constraint and the residual assumption.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/historical-limitations/README.md",
+              "sha256": "eefe05b5e2d628c06d7a0857285f69c54d5b6ef5da85da9578c016b66c72f061"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/historical-limitations/feasibility-changes.md",
+              "sha256": "490d4a3cd51c0e9f37284fbcd429d760323fbea820553269e1cef24407ea44d0"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/historical-limitations/README.md",
+            "research/phase-01/historical-limitations/feasibility-changes.md"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -255,7 +375,7 @@
         "Specify baseline, observation, intervention, incumbent, reversal, independent adjudication, holdouts, prospective freeze, attribution, functional checks and residual risks."
       ],
       "owner": "Research Director /root",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "EV-01–EV-04 — Validated-by-design controls, cohort registration, independent review and attributable evidence rules specified.",
       "supporting_evidence": [
         "research/phase-01/validation-standard/README.md"
@@ -267,13 +387,29 @@
       "known_limitations": "Method proposed. Cohort size, case eligibility yield, operational and prospective efficacy unverified.",
       "internal_review": "A003 verified scope of checkpoint observations and public availability versus timestamp; A-R01/A-R04 resolved for design.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/validation-standard/README.md",
+              "sha256": "f68c347affc72f251941d024c15cf8aaa4ecf531b4bd4cb0acf49942112a8c04"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/validation-standard/README.md"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -292,7 +428,7 @@
         "Tie ranked candidates to prior art and falsification and propose no more than three bounded directions with evidence and cost boundaries."
       ],
       "owner": "Research Director /root",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "F001–F005 and G01–G06 — Scoped guarantees are established. Recommend one conditional evidence-method comparison. Six directions ranked. The only selected candidate is an incremental deployment-review comparison. One comparison of existing Linux confinement assurance, with explicit early stop and limited outcomes.",
       "supporting_evidence": [
         "research/phase-01/executive-assessment.md",
@@ -312,13 +448,47 @@
       "known_limitations": "Only G01 proposed conditionally. Novelty, benefit, transfer and return remain unverified.",
       "internal_review": "A003 reviewed the actual assessment, gap ranking and recommendation and confirmed revisions with unresolved comparator risk.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/executive-assessment.md",
+              "sha256": "a59ee27312138d1e59df483889215f9dd695a7647b55f80d849cb708f44f3707"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/gap-analysis/README.md",
+              "sha256": "e0d835483a68419b467620060e2f15e1b20551663db2b28d115eed140e5a8ae9"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/gap-analysis/matrix.csv",
+              "sha256": "498888f55f19460cd45e6822652a213ef04124fb54a5c269f52daa44e4e4d78c"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/phase-02-recommendation.md",
+              "sha256": "6ea3e2f213abf233a67db713a0c5fa94c047f25f8ba8f9aacc447a8daa1ca905"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/executive-assessment.md",
+            "research/phase-01/gap-analysis/README.md",
+            "research/phase-01/gap-analysis/matrix.csv",
+            "research/phase-01/phase-02-recommendation.md"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -352,7 +522,7 @@
         "Preserve blind-stage review, critique exact draft revisions, document counterevidence, recheck material revisions and preserve dissent."
       ],
       "owner": "Adversarial reviewer /root/adversarial",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "A-F01–A-F09 and A-R01–A-R06 — Blind assessment and revision-specific independent review preserved. Conditional support survives the adversarial challenge.",
       "supporting_evidence": [
         "research/phase-01/adversarial-review/README.md",
@@ -365,13 +535,35 @@
       "known_limitations": "Separate AI session and blinded first stage. No external reviewer or independent science replication.",
       "internal_review": "Director acted on material objections including the final workload-specific source correction. The Director checked the final Brandt single-workload attribution against Runtime Measurements.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/adversarial-review/README.md",
+              "sha256": "ae2c0ac9f8937119451fa7a5dc759c8bf41920fb06ff4295d569f347afc7463c"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/adversarial-review/blind-review.md",
+              "sha256": "0e86f11875ba7eba6a1042897fef9171a9908a5fa7d1613ff3290fdca95e1b7f"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/adversarial-review/README.md",
+            "research/phase-01/adversarial-review/blind-review.md"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -395,7 +587,7 @@
         "Integrate all artifacts, record execution, validate dependencies and references, and submit an auditable revision with PI decisions pending."
       ],
       "owner": "Research Director /root",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "DEC-01–DEC-06 and verification log — Assigned roles, issued instructions, task status, decisions and dependencies preserved locally. Explicit task and deliverable acceptance submissions bound to the local release snapshot.",
       "supporting_evidence": [
         "research/phase-01/research-log.md",
@@ -411,13 +603,53 @@
       "known_limitations": "Local Git only. Official acceptance, closure and Phase 2 authorization are PI decisions.",
       "internal_review": "Director checked package integrity and that acceptance state remains pending.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/research-log.md",
+              "sha256": "e7186bb24979bc41e3385e50f97b3e0995b543fe3d79bb42765658f1bc4e2a1b"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/management/delegation-log.md",
+              "sha256": "0bc6292d51b682733e07f1a6c5b0813f2de7de57f339711ce293310a0263be09"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/management/tasks.json",
+              "sha256": "7e0ba89c0c1facec9a4685d5017962f247f80046ec6c45763fc50e8ffd18b23c"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/management/dependencies.json",
+              "sha256": "0e84dc18a494a67352a769f51ee18c8b8a606f8cde2f35a83258b84327db6152"
+            },
+            {
+              "revision": "ra-001-phase-01-submission-v1",
+              "path": "research/management/acceptance-register.json",
+              "sha256": null
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/research-log.md",
+            "research/management/delegation-log.md",
+            "research/management/tasks.json",
+            "research/management/dependencies.json",
+            "research/management/acceptance-register.json"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -456,7 +688,7 @@
         "Provide the evidence-based executive finding and a qualified continuation decision."
       ],
       "owner": "Research Director /root",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "Scoped guarantees are established. Recommend one conditional evidence-method comparison.",
       "supporting_evidence": [
         "research/phase-01/executive-assessment.md"
@@ -468,13 +700,29 @@
       "known_limitations": "Targeted evidence. Economics and workflow benefit remain unverified.",
       "internal_review": "A003 reviewed the actual assessment, gap ranking and recommendation and confirmed revisions with unresolved comparator risk.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/executive-assessment.md",
+              "sha256": "a59ee27312138d1e59df483889215f9dd695a7647b55f80d849cb708f44f3707"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/executive-assessment.md"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -493,7 +741,7 @@
         "Cover the requested academic families with source-level traceability and counterevidence."
       ],
       "owner": "Academic literature lead /root/literature",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "Six literature findings and 56 source entries cover limitations and established mechanisms.",
       "supporting_evidence": [
         "research/phase-01/literature-review/README.md"
@@ -504,13 +752,29 @@
       "known_limitations": "Source review with limited replication and no systematic literature census.",
       "internal_review": "Director checked scope, anchor integrity and main claims against source excerpts.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/literature-review/README.md",
+              "sha256": "01706345ce719ffb20bdfe6932d905df30cb6d9fc051c44d8b208ec5e737c726"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/literature-review/README.md"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -529,7 +793,7 @@
         "Provide a machine-readable cross-sector inventory with qualified evidence and provenance."
       ],
       "owner": "Systems evidence lead /root/systems",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "Registry describes implementations, evidence and trusted boundaries.",
       "supporting_evidence": [
         "research/phase-01/prior-art/README.md",
@@ -541,13 +805,35 @@
       "known_limitations": "Purposive set. Product costs and field efficacy not measured.",
       "internal_review": "Director checked registry schema, source references and SQL, kernel and verified-sandbox boundaries.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/prior-art/README.md",
+              "sha256": "287b0f87521edfa7973fca2d581c73bd891673a8fb4ddae79590e0f8efb67b54"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/prior-art/registry.json",
+              "sha256": "e7fb098832e97aff42c5d143c76a14cf368032dbfdfc33611290bf8ab7e0a9d1"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/prior-art/README.md",
+            "research/phase-01/prior-art/registry.json"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -571,7 +857,7 @@
         "Separate historical engineering trade-offs from enduring constraints and identify recent changes."
       ],
       "owner": "Systems evidence lead /root/systems",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "Engineering and deployment barriers improved in particular stacks while fundamental information and trust limits remain.",
       "supporting_evidence": [
         "research/phase-01/historical-limitations/README.md",
@@ -584,13 +870,35 @@
       "known_limitations": "Source support varies by workload and environment.",
       "internal_review": "Director checked separation of dated workloads, current costs and organizational explanations. Director verified that examples identify the earlier constraint and the residual assumption.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/historical-limitations/README.md",
+              "sha256": "eefe05b5e2d628c06d7a0857285f69c54d5b6ef5da85da9578c016b66c72f061"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/historical-limitations/feasibility-changes.md",
+              "sha256": "490d4a3cd51c0e9f37284fbcd429d760323fbea820553269e1cef24407ea44d0"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/historical-limitations/README.md",
+            "research/phase-01/historical-limitations/feasibility-changes.md"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -614,7 +922,7 @@
         "Provide precise feasibility and impossibility under explicit assumptions."
       ],
       "owner": "Research Director /root",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "Complete mediation permits a bounded safety guarantee. Missing intent, undecidability and liveness create precise conditional limits.",
       "supporting_evidence": [
         "research/phase-01/theoretical-feasibility/README.md"
@@ -625,13 +933,29 @@
       "known_limitations": "Model-level results require proof-to-deployment correspondence.",
       "internal_review": "A003 reviewed theory and the Director checked primary sources. A-R05 caveat retained.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/theoretical-feasibility/README.md",
+              "sha256": "386649b7cf0c6bfd10422dbc490e3f57a0b9a34d94ca86a45c4a3de470f70989"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/theoretical-feasibility/README.md"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -650,7 +974,7 @@
         "Cover the twelve requested classes in aligned readable and machine-readable matrices."
       ],
       "owner": "Research Director /root",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "Twelve class or outcome entries map to distinct, sometimes overlapping properties.",
       "supporting_evidence": [
         "research/phase-01/vulnerability-classification/README.md",
@@ -662,13 +986,35 @@
       "known_limitations": "Representative CWE mapping, not whole-taxonomy exhaustiveness.",
       "internal_review": "Director checked readability, source mapping and matching matrix rows.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/vulnerability-classification/README.md",
+              "sha256": "fa575b092634ced69a22f08f56c6951f37cf0309b57c04f0d84610630c87d95e"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/vulnerability-classification/matrix.csv",
+              "sha256": "df67344a02f2f01a42b8ac8bcedbe2b1898da83162dce6367df7db6defabccb9"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/vulnerability-classification/README.md",
+            "research/phase-01/vulnerability-classification/matrix.csv"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -692,7 +1038,7 @@
         "Rank residual opportunities on evidence, significance and feasibility with falsification criteria."
       ],
       "owner": "Research Director /root",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "Six directions ranked. The only selected candidate is an incremental deployment-review comparison.",
       "supporting_evidence": [
         "research/phase-01/gap-analysis/README.md",
@@ -705,13 +1051,35 @@
       "known_limitations": "Nearest literature limits the gap. Incremental scientific novelty remains unverified.",
       "internal_review": "A003 reviewed the actual assessment, gap ranking and recommendation and confirmed revisions with unresolved comparator risk.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/gap-analysis/README.md",
+              "sha256": "e0d835483a68419b467620060e2f15e1b20551663db2b28d115eed140e5a8ae9"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/gap-analysis/matrix.csv",
+              "sha256": "498888f55f19460cd45e6822652a213ef04124fb54a5c269f52daa44e4e4d78c"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/gap-analysis/README.md",
+            "research/phase-01/gap-analysis/matrix.csv"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -735,7 +1103,7 @@
         "Define controlled, reproducible, attributable validation and prospective evidence limitations."
       ],
       "owner": "Research Director /root",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "Validated-by-design controls, cohort registration, independent review and attributable evidence rules specified.",
       "supporting_evidence": [
         "research/phase-01/validation-standard/README.md"
@@ -746,13 +1114,29 @@
       "known_limitations": "Protocol design only. No prospective observation or field evaluation.",
       "internal_review": "A003 verified scope of checkpoint observations and public availability versus timestamp; A-R01/A-R04 resolved for design.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/validation-standard/README.md",
+              "sha256": "f68c347affc72f251941d024c15cf8aaa4ecf531b4bd4cb0acf49942112a8c04"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/validation-standard/README.md"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -771,7 +1155,7 @@
         "Preserve an independently written blind review and revision-specific challenge with recorded disposition."
       ],
       "owner": "Adversarial reviewer /root/adversarial",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "Blind assessment and revision-specific independent review preserved. Conditional support survives the adversarial challenge.",
       "supporting_evidence": [
         "research/phase-01/adversarial-review/README.md",
@@ -783,13 +1167,35 @@
       "known_limitations": "Review independence is at the AI session and assignment level.",
       "internal_review": "Director acted on material objections including the final workload-specific source correction.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/adversarial-review/README.md",
+              "sha256": "ae2c0ac9f8937119451fa7a5dc759c8bf41920fb06ff4295d569f347afc7463c"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/adversarial-review/blind-review.md",
+              "sha256": "0e86f11875ba7eba6a1042897fef9171a9908a5fa7d1613ff3290fdca95e1b7f"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/adversarial-review/README.md",
+            "research/phase-01/adversarial-review/blind-review.md"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -813,7 +1219,7 @@
         "Recommend at most three bounded research directions and define success, failure, costs and early stop."
       ],
       "owner": "Research Director /root",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "One comparison of existing Linux confinement assurance, with explicit early stop and limited outcomes.",
       "supporting_evidence": [
         "research/phase-01/phase-02-recommendation.md"
@@ -825,13 +1231,29 @@
       "known_limitations": "Positive signal, reviewer availability, commercial value and transfer remain unverified.",
       "internal_review": "A003 reviewed the actual assessment, gap ranking and recommendation and confirmed revisions with unresolved comparator risk.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/phase-02-recommendation.md",
+              "sha256": "6ea3e2f213abf233a67db713a0c5fa94c047f25f8ba8f9aacc447a8daa1ca905"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/phase-02-recommendation.md"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -850,7 +1272,7 @@
         "Record actual execution, responsibilities, reviews, dependency relationships and repo operations."
       ],
       "owner": "Research Director /root",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "Assigned roles, issued instructions, task status, decisions and dependencies preserved locally.",
       "supporting_evidence": [
         "research/phase-01/research-log.md",
@@ -864,13 +1286,47 @@
       "known_limitations": "No remote, hosted checks or publication.",
       "internal_review": "Director checked package integrity and that acceptance state remains pending.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/phase-01/research-log.md",
+              "sha256": "e7186bb24979bc41e3385e50f97b3e0995b543fe3d79bb42765658f1bc4e2a1b"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/management/delegation-log.md",
+              "sha256": "0bc6292d51b682733e07f1a6c5b0813f2de7de57f339711ce293310a0263be09"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/management/tasks.json",
+              "sha256": "7e0ba89c0c1facec9a4685d5017962f247f80046ec6c45763fc50e8ffd18b23c"
+            },
+            {
+              "revision": "bafb906a4195ff87e420000744bd26480e04142d",
+              "path": "research/management/dependencies.json",
+              "sha256": "0e84dc18a494a67352a769f51ee18c8b8a606f8cde2f35a83258b84327db6152"
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/phase-01/research-log.md",
+            "research/management/delegation-log.md",
+            "research/management/tasks.json",
+            "research/management/dependencies.json"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -904,7 +1360,7 @@
         "Bind all required task and artifact submissions to exact scope and revisions with PI fields pending."
       ],
       "owner": "Research Director /root",
-      "operational_status": "Ready for Acceptance",
+      "operational_status": "Accepted",
       "summary_of_findings": "Explicit task and deliverable acceptance submissions bound to the local release snapshot.",
       "supporting_evidence": [
         "research/management/acceptance-register.json"
@@ -915,13 +1371,29 @@
       "known_limitations": "PI decision, acceptance date and authorization are pending.",
       "internal_review": "Director checked package integrity and that acceptance state remains pending.",
       "research_director_recommendation": "Accept the submitted scope as Phase 1 research.",
-      "acceptance_status": "Pending PI decision",
+      "acceptance_status": "Accepted",
       "principal_investigator": {
-        "decision": null,
-        "accepted_revision": null,
-        "evidence_reviewed": null,
-        "acceptance_date": null,
-        "authorization": null,
+        "decision": "Accepted",
+        "accepted_revision": {
+          "tag": "ra-001-phase-01-submission-v1",
+          "commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6",
+          "artifact_references": [
+            {
+              "revision": "ra-001-phase-01-submission-v1",
+              "path": "research/management/acceptance-register.json",
+              "sha256": null
+            }
+          ]
+        },
+        "evidence_reviewed": {
+          "decision_package": "RA-001-PHASE-01-01",
+          "scoped_evidence": [
+            "research/management/acceptance-register.json"
+          ],
+          "inspection_note": "PI explicitly accepted the referenced submission. Specific inspection steps were not separately reported."
+        },
+        "acceptance_date": "2026-12-14",
+        "authorization": "Principal Investigator replied “accept” to the explicit disposition request for all 22 submissions at ra-001-phase-01-submission-v1.",
         "conditions": null
       },
       "repository_references": [
@@ -934,13 +1406,18 @@
     }
   ],
   "phase_closure": {
-    "status": "Awaiting PI action",
-    "authorized_by": null,
-    "date": null
+    "status": "Officially Complete",
+    "authorized_by": "Principal Investigator",
+    "date": "2026-12-14",
+    "recorded_at": "2026-12-14T11:51:28-05:00",
+    "authorization": "PI instructed “Close phase 1 and I authorize pilot run”, then answered “accept” to the explicit disposition request for all 22 tagged submissions.",
+    "accepted_submission_commit": "ced090efb9a7315cbd8b8105b5663e9dc2ed47d6"
   },
   "phase_02_authorization": {
-    "status": "Awaiting separate PI decision. Phase 2 has not started.",
-    "authorized_by": null,
-    "date": null
+    "status": "Authorized for P2-Q01 only",
+    "authorized_by": "Principal Investigator",
+    "date": "2026-12-14",
+    "authorization": "“Close phase 1 and I authorize pilot run”",
+    "scope": "research/phase-01/phase-02-recommendation.md at ra-001-phase-01-submission-v1"
   }
 }

@@ -57,14 +57,15 @@ def validate_dependencies(tasks, edges):
         traverse(key, set())
 
 
-def verify_revision(register, tag):
+def verify_revision(tag):
     def git(*args):
         return subprocess.check_output(["git", *args], cwd=ROOT)
 
     tag_commit = git("rev-parse", f"{tag}^{{commit}}").decode().strip()
+    register = json.loads(git("show", f"{tag_commit}:research/management/acceptance-register.json"))
+    assert tag == register["repository"]["submission_tag"]
     base_commit = register["repository"]["evidence_commit"]
     assert git("rev-parse", f"{tag_commit}^").decode().strip() == base_commit
-    assert json.loads(git("show", f"{tag_commit}:research/management/acceptance-register.json")) == register
     for entry in register["submissions"]:
         for record in entry["repository_references"]:
             path = record["path"]
@@ -112,12 +113,20 @@ def main():
         assert task["status"] == submissions[key]["operational_status"]
     for row in submissions.values():
         assert all((ROOT / path).is_file() for path in row["supporting_evidence"]), row["id"]
+        pi = row["principal_investigator"]
         if row["acceptance_status"] == "Pending PI decision":
-            assert all(value is None for value in row["principal_investigator"].values()), row["id"]
+            assert all(value is None for value in pi.values()), row["id"]
+        if row["acceptance_status"] == "Accepted":
+            assert row["operational_status"] == pi["decision"] == "Accepted", row["id"]
+            assert all(pi[key] for key in ("accepted_revision", "evidence_reviewed", "acceptance_date", "authorization")), row["id"]
+            assert pi["accepted_revision"]["artifact_references"] == row["repository_references"], row["id"]
+    if register["phase_status"] == "Officially Complete":
+        assert register["phase_closure"]["authorized_by"] == "Principal Investigator"
+        assert all(row["acceptance_status"] in {"Accepted", "Waived"} for row in submissions.values())
     validate_dependencies(tasks, load(MANAGEMENT / "dependencies.json")["edges"])
     if args.tag:
         assert args.tag == register["repository"]["submission_tag"]
-        verify_revision(register, args.tag)
+        verify_revision(args.tag)
     print(f"{len(docs)} Markdown documents and {links} local links/anchors")
     print(f"{len(implementations)} implementations, {len(sources)} registry sources, {len(keys)} bibliography records")
     print(f"{matrices['V']} vulnerability rows, {matrices['G']} ranked gap rows")
